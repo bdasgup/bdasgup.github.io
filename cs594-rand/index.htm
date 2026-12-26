@@ -1,0 +1,599 @@
+<html>
+
+<script type="text/javascript">
+  function blink() {
+  var blinks = document.getElementsByTagName('blink');
+  for (var i = blinks.length - 1; i >= 0; i--) {
+  var s = blinks[i];
+  s.style.visibility = (s.style.visibility === 'visible') ? 'hidden' : 'visible';
+}
+window.setTimeout(blink, 1000);
+}
+if (document.addEventListener) document.addEventListener("DOMContentLoaded", blink, false);
+else if (window.addEventListener) window.addEventListener("load", blink, false);
+else if (window.attachEvent) window.attachEvent("onload", blink);
+else window.onload = blink;
+</script>
+
+
+
+<SCRIPT language=JavaScript>
+
+var message = "function disabled";
+
+function rtclickcheck(keyp){ if (navigator.appName == "Netscape" && keyp.which == 3){ alert(message); return false; }
+
+if (navigator.appVersion.indexOf("MSIE") != -1 && event.button == 2) { alert(message); return false; } }
+
+document.onmousedown = rtclickcheck;
+
+</SCRIPT>
+
+
+<!-- This line links your CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+
+
+
+
+
+
+
+
+<head>
+<title>Welcome to the course webpage for CS 594</title>
+<style type="text/css">
+	p {font : normal 13pt sans-serif ; }
+	p {line-height : 150% ; }
+	ul {font : normal 13pt sans-serif ; }
+	ul {line-height : 200% ; }
+	dl {line-height : 200% ; }
+	dl {font : normal 13pt sans-serif ; }
+	center {line-height : 200% ; }
+	center {font : normal 13pt sans-serif ; }
+	tr {line-height : 200% ; }
+	tr {font : normal 13pt sans-serif ; }
+</style>
+</head>
+
+<body lang=EN-US link=blue vlink=purple style='tab-interval:.5in'>
+
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+<center>
+<font COLOR=blue style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:400">
+<font size=+2>
+Welcome to the web page for CS 594: <b>Randomized Techniques for Designing Algorithms and Proving Lower Bounds</b>
+</font>
+</font>
+</center>
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+
+<center>
+<font color=red style="font-family:Garamond,sans-serif;font-size:18pt;font-weight:600"> 
+All classes during the week of March 16 to March 20 are CANCELED
+</font>
+</center>
+
+<hr size=5 color=blue noshade>
+<hr size=5 color=blue noshade>
+
+
+
+<BODY> 
+<body text="#000000" bgcolor="#FFFFFF" link="#0000EE" vlink="#551A8B" alink="#FF0000">
+
+<style>
+.indented {
+  padding-left: 50pt;
+  padding-right: 0pt;
+}
+</style>
+
+
+<p style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+
+<P>
+
+<font color=purple style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600"> 
+
+<ul>
+
+<li> <a href="#a1">Course syllabus (basic information about the course, grading, policies, final examination,
+<font color="black">
+<div class="rotating-new"><sup>NEW</sup></div>AI Policy
+</font>
+and so forth)</a>
+
+<li> <a href="#a2">Grading policy</a>
+
+<li> <a href="#a3">Rules and policies</a>
+
+<li> <a href="#a4">Powerpoint/PDF slides or relevant html links</a>
+
+<li> <a href="#a6">Lecture notes by students</a>
+
+<li> <a href="#a5">Homeworks, exam announcements, suggested exercises etc. etc.</a>
+</ul>
+
+
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+<center>
+	<b>
+		<font color=red style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600"> 
+		<font size=+2>
+		<a name="a1">
+    Course Information and Syllabus (tentative, subject to update as necessary)
+		</font>
+		</font>
+	</b>
+</center>
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+
+
+<TABLE>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> Course Number: <td> CS 594
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> Call Number (CRN) <td> 42282
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> Title <td> Randomized Techniques for Designing Algorithms and Proving Lower Bounds
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> <td> &nbsp; <td> </tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> Lecture meeting times and place <td> Monday and Wednesday 2:00 to 3:15 PM, CDRLC 2407
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> <td> &nbsp; <td> </tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> Course webpage <td> <a href="http://bdasgup.github.io/cs594-rand">http://bdasgup.github.io/cs594-rand</a> 
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> Instructor <td> Prof. Bhaskar DasGupta
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> <td>  email: bdasgup@uic.edu
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                <td> <td> 
+								      Office phone: 312-355-1319 
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                <td> <td> Office hours: Monday and Wednesday, 1:00 PM to 2:00 PM, at CDRLC 4464
+			<br>
+		        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+			and other times by <b>appointment only</b>
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> <td> &nbsp; <td> </tr>
+
+  <TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> Required textbook <td> none
+	</tr>
+
+  <TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> Suggested optional textbooks <td> (a) Randomized Algorithms
+	</tr>
+
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                <td> <td> 
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+         R. Motwani and P. Raghavan
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                <td> <td> 
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+         Cambridge University Press, New York, NY, 1995
+	</tr>
+
+
+  <TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> <td> (b) The probabilistic method 
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                <td> <td> 
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+        N. Alon and J. H. Spencer
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                <td> <td> 
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+        Wiley-Interscience, 2000
+	</tr>
+
+
+
+<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+		<td> <td> (c) Probability and Computing: Randomization and Probabilistic Techniques 
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                <td> <td> 
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+		in Algorithms and Data Analysis 
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                <td> <td> 
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+        M. Mitzenmacher and E. Upfal 
+	</tr>
+
+	<TR style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+		<TD> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+                <td> <td> 
+				 &nbsp;&nbsp;&nbsp;&nbsp;
+        2<sup>nd</sup> Edition, Cambridge University Press, 2017
+	</tr>
+
+
+</TABLE>
+
+<p style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+
+<ul>
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+Can you check if a proof is correct by checking only a small part of the proof? Can you check if two 
+documents are identical without checking the entire documents? The answers for many questions of these types are 
+in the affirmative if the algorithms are allowed to toss coins.
+
+<p style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+
+Over the last two decades, randomization techniques are extremely powerful tools in designing algorithms as well 
+as in showing algorithms of certain kinds cannot exist. Randomized techniques are ubiquitous in algorithmic designs 
+and analysis and in fact, as quantum mechanics dictates, nature is inherently probabilistic. However, a systematic 
+approach to understanding various aspects of these techniques are crucial, as opposed to just designing ad-hoc 
+randomized techniques narrowly tailor-made for a specific application.
+
+<p style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+In this course, we will discuss various types of randomized techniques with their precise 
+mathematical analysis and show how to apply these techniques in designing algorithms for well-known CS problems. 
+In addition, we will also discuss limits of randomization methods, namely algorithms of certain types 
+(<i>e.g.</i>, resource-constrained) that cannot be achieved by any randomized methods.
+
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+Prerequisite: &nbsp;&nbsp;CS 401 or equivalent
+(prior enrollment in CS 501 is encouraged but not required)
+</ul>
+
+
+
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+<center>
+	<b>
+		<font size=+2 color=red style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600"> 
+		<font size=+2>
+		<a name="a2">
+Grading policy (subject to adjustment as the class progresses)
+		</font>
+		</font>
+	</b>
+</center>
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+
+
+<p style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+<b>
+		Class attendence is compulsory without valid reasons and will be counted towards your grade.
+</b>
+<p>
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+<b>
+Attendance during the first two weeks of classes will contribute to your final grade in the following manner:
+
+<ul>
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+<b>
+first week - 30% 
+</b>
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+<b>
+second week - additional 20% 
+</b>
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+<b>
+Unless it was mutually agreed upon before the begining of the first class, students will be subject to the above policy without any exceptions
+</b>
+</ul>
+
+</b>
+
+<p>
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+The final grades will be based on homeworks, exams and class participation/regular attendance 
+</ul>
+
+<p>
+
+
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+<center>
+	<b>
+		<font size=+2 color=red style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600"> 
+		<font size=+2>
+		<a name="a3">
+		Rules and Policies
+		</font>
+		</font>
+	</b>
+</center>
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+
+
+<p style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:400">
+
+
+<ul>
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+<font color=red size=+2>
+<b>The course webpage may contain many materials related to the course. Please check the course webpage frequently (for example, at least once in every two days). You will be responsible for not checking the webpage frequently.</b>
+</font>
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:400">
+<font color=red size=+2>
+<b>
+The terms of this syllabus are subject to change by announcements in class,
+on the course website or by email.
+</b>
+</font>
+		 
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:400">
+		 <b>Incompletes</b>: The UIC
+     Undergraduate catalog states that in addition to needing excellent
+     justification for an incomplete, a student must also have been
+     &quot;making satisfactory progress in the course.&quot; Therefore, no
+     matter how good your excuse, I will not grant you an incomplete if you
+     have less than a C average at the time you ask for an incomplete. 
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:400">
+		 <b>Statute of limitations</b>:
+     No grading questions or complaints, no matter how justified, will be
+     listened to one week after the item in question has been returned. 
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:400">
+     <b>Cheating</b>: Cheating
+     will not be tolerated. All work you submitted must be entirely your own.
+     Any suspicious similarities between students' work (this includes
+     homework and exams) will be recorded and brought to the attention
+     of the Dean. <b>The MINIMUM penalty for any student found cheating will be to
+     receive a 0 for the item in question, and dropping your final course grade
+     one letter. The MAXIMUM penalty will be expulsion from the University.</b>
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:400">
+		 <b>Late assignments</b>:
+     Late assignments will not, in general, be accepted. They will never be
+     accepted if the student has not made special arrangements with me <b>at least
+     one day</b> before the assignment is due. If a late assignment is accepted it
+     is subject to a <b>reduction in score as a late penalty</b>.
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:400">
+     <b>Classroom Conduct</b>:
+     Classroom discussions and questions are a valuable part of the learning
+     process and are encouraged. However, <b>students who repeatedly talk among
+     themselves disrupting the class lecture will be asked to leave</b>.
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:400">
+
+<font color=green size=+1>
+<div class="rotating-new">NEW</div>
+     <b>AI Policy</b>: 
+</font>
+
+
+<table cellspacing="30" cellpadding="-10">
+<font color=black>
+	<tr>
+		<td> <font size=+1><b>Definition of AI</b></font> 
+		<td> 
+Generative AI is a technology that outputs novel, human-like content using predictive algorithms.
+Generative AI refers to advanced machine learning models trained on vast datasets to predict and assemble data patterns into original outputs. It appears in code generators such as GitHub Copilot, OpenAI's Codex, and Claude Sonnet.
+	</tr>
+
+	<tr>
+		<td> <font size=+1><b>Description of Appropriate AI Use</b></font> 
+		<td> 
+
+<font color=red>
+<b>
+Generative AI is allowed in this course as a study aid to help you memorize and understand information. 
+However, these tools are intended solely for your private use. No AI-generated materials may be uploaded or submitted as graded assignments.
+<p>
+When prompting AI tools, do not include any personal or sensitive information, such as financial data, medical records, personal identifiers, login credentials, academic records, or disciplinary records.
+</b>
+</font>
+
+	</tr>
+
+
+	<tr>
+
+		<td> <font size=+1><b>Rationale</b></font> 
+		<td> 
+		<ul>
+		<li>
+		Generative AI tools can enhance learning in specific situations, as facilitated during our on-campus class meetings.
+		<li>
+Offloading cognitive tasks to generative AI tools can interfere with learning and should be done only after explicit instructions from the teaching team.
+		</ul>
+	</tr>
+
+	<tr>
+		<td> <font size=+1><b>Disclosure of AI use</b></font> 
+		<td> 
+<font color=red>
+<b>
+Students are required to disclose the tools they used, explain how they were used, and label any unedited AI-generated visual, textual, or audio content.
+</b>
+</font>
+	</tr>
+
+	<tr>
+		<td> <font size=+1><b>
+Detection and Consequences
+		</b></font> 
+		<td> 
+<font color=red>
+<b>
+Instructors may review submitted work for signs of inappropriate generative AI use. If a student is suspected of using generative AI tools inappropriately for coursework, the instructor will take appropriate measure in accordance with the "Cheating" policy mentioned before.
+</b>
+</font>
+	</tr>
+
+</font>
+</table>
+
+
+
+</ul>
+
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+<center>
+	<b>
+		<font size=+2 color=red style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600"> 
+		<font size=+2>
+		<a name="a4">
+Powerpoint/PDF slides or relevant html links for the course
+		</font>
+		</font>
+	</b>
+</center>
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+
+<p>
+
+<ul>
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+<a href="Topic01_Basic_Probability_Concepts.pptx">
+Basic probability concepts (discrete and continuous random variables, expectation, variance, higher-order moments, various well-known distributions, central limit theorem etc.)
+</a>
+
+<p>
+
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+
+</ul>
+
+
+
+<p>
+
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+<center>
+	<b>
+		<font size=+2 color=red style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600"> 
+		<font size=+2>
+		<a name="a6">
+Lecture notes by students
+		</font>
+		</font>
+	</b>
+</center>
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+
+<ul>
+<li>
+</ul>
+
+
+<!--
+<ul>
+
+<li style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600">
+<b>
+01/13/2020: <a href="cs594-1-13-2020.pdf">Introduction, Randomized quicksort</a>, Scribe: Ramana Rao Akula
+</b>
+
+</ul>
+-->
+
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+
+<p>
+
+
+
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+<center>
+	<b>
+		<font size=+2 color=red style="font-family:Garamond,sans-serif;font-size:15pt;font-weight:600"> 
+		<font size=+2>
+		<a name="a5">
+			Homeworks, suggested exercises etc. etc.
+		</font>
+		</font>
+	</b>
+</center>
+<hr size=5 color=red noshade>
+<hr size=5 color=red noshade>
+
+<ul>
+<li> 
+</ul>
+
+
+</body>
+</html>
